@@ -1,0 +1,16 @@
+{
+  "name": "evm-wallet-generator",
+  "version": "1.0.0",
+  "description": "Generate EVM wallets with mnemonic and private key",
+  "main": "generate-wallet.js",
+  "scripts": {
+    "start": "node generate-wallet.js",
+    "balance": "node check-balance.js"
+  },
+  "keywords": ["wallet", "evm", "ethereum", "generator"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.13.0"
+  }
+}
